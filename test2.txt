@@ -1,0 +1,12 @@
+INTRODCTION OF GIT
+ Git
+ Git is a version control system
+ It tracks code changes
+ Helps multiple developers work together
+GitHub (Online)
+ GitHub is a cloud platform to store Git repositories
+ Used for:
+o Online code storage
+o Team collaboration
+o Project sharing
+o CI/CD &amp; deployment
